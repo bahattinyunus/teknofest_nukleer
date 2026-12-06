@@ -222,3 +222,15 @@ Bu sürümle birlikte simülasyona aşağıdaki kritik mühendislik bileşenleri
 <p align="center">
   <sub>Design by <strong>Arat Dynamics</strong></sub>
 </p>
+
+
+<p align="center">
+  <a href="https://www.teknofest.org/">
+    <img src="https://img.shields.io/badge/TEKNOFEST-Projesi-0B3D91?style=for-the-badge" alt="TEKNOFEST Projesi" />
+  </a>
+</p>
+
+<p align="center">
+  <strong>TEKNOFEST Projesi</strong><br/>
+  <sub>Design by <strong>Arat Dynamics</strong> · Bahattin Yunus ÇETİN</sub>
+</p>
