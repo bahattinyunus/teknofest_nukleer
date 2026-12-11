@@ -225,9 +225,6 @@ Bu sürümle birlikte simülasyona aşağıdaki kritik mühendislik bileşenleri
   <p><b>SKYGUARD AMR-OS | Nükleer Enerji Division</b><br />Mühendislik, Emniyet ve İnovasyon</p>
 </div>
 
-<p align="center">
-  <sub>Design by <strong>Arat Dynamics</strong></sub>
-</p>
 
 
 <p align="center">
